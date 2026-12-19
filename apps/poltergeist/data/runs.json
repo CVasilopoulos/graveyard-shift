@@ -222,5 +222,12 @@
     "ghostCount": 1,
     "resolvedCount": 0,
     "runAt": "2026-12-18T11:29:00.940Z"
+  },
+  {
+    "confirmedCount": 12,
+    "errorSources": [],
+    "ghostCount": 1,
+    "resolvedCount": 0,
+    "runAt": "2026-12-19T10:53:48.390Z"
   }
 ]
